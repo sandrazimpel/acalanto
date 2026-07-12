@@ -1,0 +1,14 @@
+{
+  "name": "Acalanto — Avaliação de Dor Neonatal",
+  "short_name": "Acalanto",
+  "description": "Avaliação sistemática de dor em recém-nascidos na UTI neonatal (escala NIPS). 100% local, sem backend.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf6f0",
+  "theme_color": "#faf6f0",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
